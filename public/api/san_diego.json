@@ -2,7 +2,7 @@
   "slug": "san_diego",
   "city": "San Diego",
   "year": 2026,
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-03",
   "source": {
     "name": "San Diego Police Department traffic collisions (data.sandiego.gov)",
     "url": "https://data.sandiego.gov/datasets/police-collisions-details/"
@@ -11,7 +11,7 @@
   "totals": {
     "pedestrians": {
       "killed": 19,
-      "injured": 529
+      "injured": 530
     },
     "cyclists": {
       "killed": 6,
@@ -142,7 +142,7 @@
       },
       "pedestrians": {
         "killed": 0,
-        "injured": 59
+        "injured": 60
       },
       "cyclists": {
         "killed": 3,
