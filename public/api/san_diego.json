@@ -2,7 +2,7 @@
   "slug": "san_diego",
   "city": "San Diego",
   "year": 2026,
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-15",
   "source": {
     "name": "San Diego Police Department traffic collisions (data.sandiego.gov)",
     "url": "https://data.sandiego.gov/datasets/police-collisions-details/"
@@ -10,8 +10,8 @@
   "districtName": "District",
   "totals": {
     "pedestrians": {
-      "killed": 20,
-      "injured": 554
+      "killed": 21,
+      "injured": 557
     },
     "cyclists": {
       "killed": 6,
@@ -30,11 +30,11 @@
       },
       "pedestrians": {
         "killed": 3,
-        "injured": 62
+        "injured": 50
       },
       "cyclists": {
-        "killed": 1,
-        "injured": 43
+        "killed": 2,
+        "injured": 58
       }
     },
     {
@@ -46,11 +46,11 @@
       },
       "pedestrians": {
         "killed": 3,
-        "injured": 62
+        "injured": 77
       },
       "cyclists": {
         "killed": 1,
-        "injured": 42
+        "injured": 73
       }
     },
     {
@@ -61,12 +61,12 @@
         "photo": "photos/san_diego/d3.jpg"
       },
       "pedestrians": {
-        "killed": 2,
-        "injured": 62
+        "killed": 6,
+        "injured": 122
       },
       "cyclists": {
-        "killed": 1,
-        "injured": 42
+        "killed": 0,
+        "injured": 74
       }
     },
     {
@@ -77,12 +77,12 @@
         "photo": "photos/san_diego/d4.jpg"
       },
       "pedestrians": {
-        "killed": 2,
-        "injured": 62
+        "killed": 1,
+        "injured": 40
       },
       "cyclists": {
-        "killed": 1,
-        "injured": 42
+        "killed": 0,
+        "injured": 24
       }
     },
     {
@@ -94,11 +94,11 @@
       },
       "pedestrians": {
         "killed": 2,
-        "injured": 62
+        "injured": 23
       },
       "cyclists": {
-        "killed": 1,
-        "injured": 42
+        "killed": 0,
+        "injured": 17
       }
     },
     {
@@ -109,12 +109,12 @@
         "photo": "photos/san_diego/d6.jpg"
       },
       "pedestrians": {
-        "killed": 2,
-        "injured": 61
+        "killed": 3,
+        "injured": 50
       },
       "cyclists": {
-        "killed": 1,
-        "injured": 42
+        "killed": 0,
+        "injured": 33
       }
     },
     {
@@ -125,12 +125,12 @@
         "photo": "photos/san_diego/d7.jpg"
       },
       "pedestrians": {
-        "killed": 2,
-        "injured": 61
+        "killed": 0,
+        "injured": 31
       },
       "cyclists": {
         "killed": 0,
-        "injured": 42
+        "injured": 23
       }
     },
     {
@@ -141,12 +141,12 @@
         "photo": "photos/san_diego/d8.jpg"
       },
       "pedestrians": {
-        "killed": 2,
-        "injured": 61
+        "killed": 0,
+        "injured": 65
       },
       "cyclists": {
-        "killed": 0,
-        "injured": 42
+        "killed": 3,
+        "injured": 37
       }
     },
     {
@@ -157,12 +157,12 @@
         "photo": "photos/san_diego/d9.jpg"
       },
       "pedestrians": {
-        "killed": 2,
-        "injured": 61
+        "killed": 3,
+        "injured": 99
       },
       "cyclists": {
         "killed": 0,
-        "injured": 42
+        "injured": 40
       }
     }
   ]
