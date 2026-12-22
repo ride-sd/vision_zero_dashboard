@@ -11,7 +11,7 @@
   "totals": {
     "pedestrians": {
       "killed": 21,
-      "injured": 568
+      "injured": 570
     },
     "cyclists": {
       "killed": 6,
@@ -62,7 +62,7 @@
       },
       "pedestrians": {
         "killed": 6,
-        "injured": 124
+        "injured": 126
       },
       "cyclists": {
         "killed": 0,
